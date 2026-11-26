@@ -1,0 +1,806 @@
+=================================================================
+TERCEIRA ISLAND (AZORES) - 40 LOCATIONS DATABASE FOR APP SEEDING
+=================================================================
+
+SECTION 1: HUMAN-READABLE SUMMARY LIST
+-----------------------------------------------------------------
+01. Algar do Carvão | Area: Interior / Porto Judeu | Categories: [nature, geology, adventure] | Duration: 60m | Best Time: morning | Budget: $$ | Coords: (38.7285, -27.2148)
+    Description: Dormant volcanic chimney you can walk down into to see an underground lagoon and silica stalactites.
+02. Gruta do Natal | Area: Interior / Altares | Categories: [nature, geology, adventure] | Duration: 45m | Best Time: morning | Budget: $$ | Coords: (38.7375, -27.2633)
+    Description: A 697-meter-long basaltic lava tube cave equipped with walkways and lighting.
+03. Furnas do Enxofre | Area: Interior / Posto Santo | Categories: [nature, geology] | Duration: 30m | Best Time: any | Budget: $ | Coords: (38.7311, -27.2314)
+    Description: Geothermal fumarole field with wooden boardwalks passing volcanic steam vents.
+04. Miradouro da Serra do Cume | Area: Praia da Vitória / Interior | Categories: [viewpoint, nature, photography] | Duration: 30m | Best Time: morning | Budget: $ | Coords: (38.7024, -27.1436)
+    Description: Iconic viewpoint overlooking the Manta de Retalhos (patchwork green pastures) and Praia da Vitória bay.
+05. Monte Brasil | Area: Angra do Heroísmo | Categories: [nature, viewpoint, history, hiking] | Duration: 120m | Best Time: afternoon | Budget: $ | Coords: (38.6458, -27.2269)
+    Description: Extinct volcanic peninsula offering panoramic viewpoints over Angra, picnic areas, deer, and historic forts.
+06. Historic Center of Angra do Heroísmo | Area: Angra do Heroísmo | Categories: [history, culture, architecture] | Duration: 150m | Best Time: any | Budget: $ | Coords: (38.6558, -27.2181)
+    Description: UNESCO World Heritage city center featuring colorful 16th-century architecture, Praça Velha, and Rua da Sé.
+07. Jardim Duque da Terceira | Area: Angra do Heroísmo | Categories: [nature, culture, relaxation] | Duration: 60m | Best Time: afternoon | Budget: $ | Coords: (38.6575, -27.2169)
+    Description: Lush 19th-century botanical garden in the heart of Angra leading up to the Alto da Memória monument.
+08. Alto da Memória | Area: Angra do Heroísmo | Categories: [viewpoint, history, photography] | Duration: 30m | Best Time: afternoon | Budget: $ | Coords: (38.6594, -27.2167)
+    Description: Yellow obelisk monument sitting above Jardim Duque da Terceira with sweeping views of the city and bay.
+09. Fortaleza de São João Baptista | Area: Angra do Heroísmo | Categories: [history, architecture] | Duration: 90m | Best Time: morning | Budget: $ | Coords: (38.6486, -27.2244)
+    Description: Massive 16th-century Philippine fortress guarding the base of Monte Brasil.
+10. Sé Catedral de Angra do Heroísmo | Area: Angra do Heroísmo | Categories: [history, architecture, culture] | Duration: 45m | Best Time: morning | Budget: $ | Coords: (38.6553, -27.2206)
+    Description: The largest church in the Azores, featuring twin bell towers and gilded baroque woodwork.
+11. Museu de Angra do Heroísmo | Area: Angra do Heroísmo | Categories: [museum, history, culture] | Duration: 90m | Best Time: afternoon | Budget: $$ | Coords: (38.6581, -27.2186)
+    Description: Housed in a former 17th-century Franciscan convent, showcasing Azorean maritime, military, and cultural history.
+12. Palácio dos Capitães Generais | Area: Angra do Heroísmo | Categories: [museum, history, architecture] | Duration: 60m | Best Time: morning | Budget: $$ | Coords: (38.6569, -27.2192)
+    Description: Historic Jesuit college turned royal palace with period rooms, azulejo tiles, and sacred art.
+13. Piscinas Naturais dos Biscoitos | Area: Biscoitos (North Coast) | Categories: [swimming, nature, relaxation] | Duration: 120m | Best Time: afternoon | Budget: $ | Coords: (38.8022, -27.2589)
+    Description: Natural black-lava rock swimming pools fed by Atlantic tides, framed by historic stone vineyard walls.
+14. Museu do Vinho dos Biscoitos | Area: Biscoitos (North Coast) | Categories: [museum, food_and_drink, culture] | Duration: 60m | Best Time: afternoon | Budget: $$ | Coords: (38.7917, -27.2581)
+    Description: Small wine museum dedicated to Terceira's Verdelho wine tradition grown in volcanic stone curraletas.
+15. Miradouro do Facho | Area: Praia da Vitória | Categories: [viewpoint, photography] | Duration: 30m | Best Time: morning | Budget: $ | Coords: (38.7381, -27.0608)
+    Description: Hilltop monument overlooking the sandy beach, marina, and cityscape of Praia da Vitória.
+16. Praia Grande (Praia da Vitória) | Area: Praia da Vitória | Categories: [beach, swimming, relaxation] | Duration: 120m | Best Time: afternoon | Budget: $ | Coords: (38.7314, -27.0603)
+    Description: The largest sandy beach on Terceira Island, located right along Praia da Vitória's promenade.
+17. Paul da Praia da Vitória | Area: Praia da Vitória | Categories: [nature, birdwatching, relaxation] | Duration: 45m | Best Time: morning | Budget: $ | Coords: (38.7347, -27.0631)
+    Description: Restored coastal wetland reserve in the middle of town, popular for birdwatching and flat boardwalk strolls.
+18. Piscinas Naturais de Porto Martins | Area: Porto Martins (East Coast) | Categories: [swimming, nature, relaxation] | Duration: 120m | Best Time: afternoon | Budget: $ | Coords: (38.6819, -27.0581)
+    Description: Calm volcanic coastal swimming pools with easy ladder access and sun decks.
+19. Miradouro de Santa Bárbara | Area: Serra de Santa Bárbara (West) | Categories: [viewpoint, nature, photography] | Duration: 40m | Best Time: afternoon | Budget: $ | Coords: (38.7303, -27.3208)
+    Description: The highest point on Terceira (1,021m), offering panoramic views of the western coast and neighboring islands on clear days.
+20. Trilho Mistérios Negros (PRC01 TER) | Area: Interior / Altares | Categories: [hiking, nature, adventure] | Duration: 150m | Best Time: morning | Budget: $ | Coords: (38.7369, -27.2747)
+    Description: 5 km circular hike winding through volcanic lava domes, dense native juniper forest, and Lagoa do Negro.
+21. Trilho Rocha do Chambre (PRC06 TER) | Area: Biscoitos / Interior | Categories: [hiking, nature, adventure] | Duration: 180m | Best Time: morning | Budget: $ | Coords: (38.7586, -27.2564)
+    Description: 9 km trail ascending through cedar and heather forests to dramatic volcanic rock formations.
+22. Trilho Baías da Agualva (PR02 TER) | Area: Agualva (North Coast) | Categories: [hiking, nature, viewpoint] | Duration: 120m | Best Time: morning | Budget: $ | Coords: (38.7911, -27.1856)
+    Description: Scenic coastal trail along rugged northern basalt cliffs, natural coves, and seabird nesting habitats.
+23. Trilho Monte Brasil (PRC04 TER) | Area: Angra do Heroísmo | Categories: [hiking, nature, history] | Duration: 150m | Best Time: morning | Budget: $ | Coords: (38.6472, -27.2261)
+    Description: 7.5 km loop around the rim of Monte Brasil's volcanic crater with coastal batteries and forest trails.
+24. Miradouro da Ponta do Queimado | Area: Serreta (Far West) | Categories: [viewpoint, nature, photography] | Duration: 30m | Best Time: evening | Budget: $ | Coords: (38.7658, -27.3753)
+    Description: Westernmost cliffside viewpoint near the Serreta Lighthouse, ideal for watching sunsets over the Atlantic.
+25. Cascata das Frechas (Agualva) | Area: Agualva (North Coast) | Categories: [nature, relaxation, photography] | Duration: 45m | Best Time: afternoon | Budget: $ | Coords: (38.7731, -27.1939)
+    Description: Peaceful woodland waterfall and stone picnic park tucked into a green valley.
+26. Lagoa das Patas (Falca Recreational Forest) | Area: Doze Ribeiras / Interior | Categories: [nature, relaxation, family] | Duration: 45m | Best Time: afternoon | Budget: $ | Coords: (38.7192, -27.2917)
+    Description: Tranquil duck pond surrounded by cryptomeria trees, hydrangeas, and stone barbecue picnic tables.
+27. Miradouro do Raminho | Area: Raminho (Northwest) | Categories: [viewpoint, photography] | Duration: 25m | Best Time: afternoon | Budget: $ | Coords: (38.7864, -27.3389)
+    Description: Cliffside lookout overlooking terraced pastures and the islands of São Jorge and Graciosa on clear days.
+28. Zona Balnear do Negrito | Area: São Mateus (South Coast) | Categories: [swimming, history, relaxation] | Duration: 90m | Best Time: afternoon | Budget: $ | Coords: (38.6561, -27.2836)
+    Description: Coastal rocky swimming complex next to an old whale-watching station and 16th-century coastal fort.
+29. Porto de Pesca de São Mateus da Calheta | Area: São Mateus (South Coast) | Categories: [food_and_drink, culture, local_life] | Duration: 90m | Best Time: evening | Budget: $$ | Coords: (38.6567, -27.2722)
+    Description: Traditional fishing village famous for fresh grilled seafood restaurants right next to the harbor.
+30. Forte de São Sebastião (Castelinho) | Area: Angra do Heroísmo | Categories: [history, architecture, viewpoint] | Duration: 40m | Best Time: afternoon | Budget: $ | Coords: (38.6525, -27.2133)
+    Description: 16th-century seaside fortification guarding the eastern entrance to Angra Bay.
+31. Igreja da Misericórdia | Area: Angra do Heroísmo | Categories: [history, architecture, culture] | Duration: 30m | Best Time: morning | Budget: $ | Coords: (38.6539, -27.2175)
+    Description: Iconic blue-and-white baroque church sitting at the bottom of Rua Direita near Angra's marina.
+32. Miradouro da Cruz do Canário | Area: Porto Judeu (Southeast Coast) | Categories: [viewpoint, photography] | Duration: 25m | Best Time: morning | Budget: $ | Coords: (38.6475, -27.1294)
+    Description: Coastal viewpoint directly facing the Ilhéus das Cabras (Goat Islets) just offshore.
+33. Ilhéus das Cabras Boat Tour | Area: Angra do Heroísmo / Porto Judeu | Categories: [adventure, nature, wildlife] | Duration: 120m | Best Time: morning | Budget: $$$ | Coords: (38.6333, -27.1489)
+    Description: Boat excursion around the twin volcanic islets off the south coast, great for seabirds and sea caves.
+34. Império do Espírito Santo de São Sebastião | Area: Vila de São Sebastião (Southeast) | Categories: [culture, architecture, history] | Duration: 30m | Best Time: any | Budget: $ | Coords: (38.6669, -27.0919)
+    Description: One of the oldest and most ornate colorful Holy Spirit chapels on Terceira, alongside a historic parish church.
+35. Miradouro da Serra do Morião (Nasce Água) | Area: Angra do Heroísmo / Interior | Categories: [viewpoint, nature] | Duration: 30m | Best Time: afternoon | Budget: $ | Coords: (38.6853, -27.2131)
+    Description: Overlooks the fertile valley above Angra do Heroísmo and Monte Brasil in the distance.
+36. Parque Urbano do Relvão | Area: Angra do Heroísmo | Categories: [relaxation, family, nature] | Duration: 45m | Best Time: afternoon | Budget: $ | Coords: (38.6514, -27.2219)
+    Description: Waterfront green park at the foot of Monte Brasil with walking paths, views of the bay, and outdoor space.
+37. Zona Balnear da Silveira | Area: Angra do Heroísmo | Categories: [swimming, relaxation] | Duration: 90m | Best Time: afternoon | Budget: $ | Coords: (38.6531, -27.2325)
+    Description: Popular rocky ocean swimming spot just west of Angra's center with clear water and Monte Brasil views.
+38. Queijaria Vaquinha (Cinco Ribeiras) | Area: Cinco Ribeiras (Southwest) | Categories: [food_and_drink, local_life, culture] | Duration: 60m | Best Time: afternoon | Budget: $$ | Coords: (38.6811, -27.3264)
+    Description: Artisanal family-run dairy farm where visitors can taste fresh Azorean cow's milk cheeses.
+39. Ponta das Contendas | Area: São Sebastião (Southeast) | Categories: [viewpoint, history, nature] | Duration: 35m | Best Time: morning | Budget: $ | Coords: (38.6442, -27.0819)
+    Description: Dramatic basalt coastline, historic lighthouse, and coastal fort ruins where the 1829 Battle of Praia took place.
+40. Mercado Duque de Bragança | Area: Angra do Heroísmo | Categories: [food_and_drink, local_life, shopping] | Duration: 45m | Best Time: morning | Budget: $ | Coords: (38.6561, -27.2161)
+    Description: Local municipal market selling fresh Azorean produce, tropical fruits, local cheeses, and traditional pastries like Dona Amélia.
+
+=================================================================
+SECTION 2: COPY-PASTE JSON ARRAY (READY FOR JS / PYTHON / DB)
+=================================================================
+[
+  {
+    "id": 1,
+    "name": "Algar do Carvão",
+    "category": [
+      "nature",
+      "geology",
+      "adventure"
+    ],
+    "area": "Interior / Porto Judeu",
+    "coordinates": {
+      "lat": 38.7285,
+      "lng": -27.2148
+    },
+    "estimated_duration_mins": 60,
+    "best_time_of_day": "morning",
+    "budget_tier": 2,
+    "description": "Dormant volcanic chimney you can walk down into to see an underground lagoon and silica stalactites."
+  },
+  {
+    "id": 2,
+    "name": "Gruta do Natal",
+    "category": [
+      "nature",
+      "geology",
+      "adventure"
+    ],
+    "area": "Interior / Altares",
+    "coordinates": {
+      "lat": 38.7375,
+      "lng": -27.2633
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "morning",
+    "budget_tier": 2,
+    "description": "A 697-meter-long basaltic lava tube cave equipped with walkways and lighting."
+  },
+  {
+    "id": 3,
+    "name": "Furnas do Enxofre",
+    "category": [
+      "nature",
+      "geology"
+    ],
+    "area": "Interior / Posto Santo",
+    "coordinates": {
+      "lat": 38.7311,
+      "lng": -27.2314
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "any",
+    "budget_tier": 1,
+    "description": "Geothermal fumarole field with wooden boardwalks passing volcanic steam vents."
+  },
+  {
+    "id": 4,
+    "name": "Miradouro da Serra do Cume",
+    "category": [
+      "viewpoint",
+      "nature",
+      "photography"
+    ],
+    "area": "Praia da Vitória / Interior",
+    "coordinates": {
+      "lat": 38.7024,
+      "lng": -27.1436
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Iconic viewpoint overlooking the Manta de Retalhos (patchwork green pastures) and Praia da Vitória bay."
+  },
+  {
+    "id": 5,
+    "name": "Monte Brasil",
+    "category": [
+      "nature",
+      "viewpoint",
+      "history",
+      "hiking"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6458,
+      "lng": -27.2269
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Extinct volcanic peninsula offering panoramic viewpoints over Angra, picnic areas, deer, and historic forts."
+  },
+  {
+    "id": 6,
+    "name": "Historic Center of Angra do Heroísmo",
+    "category": [
+      "history",
+      "culture",
+      "architecture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6558,
+      "lng": -27.2181
+    },
+    "estimated_duration_mins": 150,
+    "best_time_of_day": "any",
+    "budget_tier": 1,
+    "description": "UNESCO World Heritage city center featuring colorful 16th-century architecture, Praça Velha, and Rua da Sé."
+  },
+  {
+    "id": 7,
+    "name": "Jardim Duque da Terceira",
+    "category": [
+      "nature",
+      "culture",
+      "relaxation"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6575,
+      "lng": -27.2169
+    },
+    "estimated_duration_mins": 60,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Lush 19th-century botanical garden in the heart of Angra leading up to the Alto da Memória monument."
+  },
+  {
+    "id": 8,
+    "name": "Alto da Memória",
+    "category": [
+      "viewpoint",
+      "history",
+      "photography"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6594,
+      "lng": -27.2167
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Yellow obelisk monument sitting above Jardim Duque da Terceira with sweeping views of the city and bay."
+  },
+  {
+    "id": 9,
+    "name": "Fortaleza de São João Baptista",
+    "category": [
+      "history",
+      "architecture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6486,
+      "lng": -27.2244
+    },
+    "estimated_duration_mins": 90,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Massive 16th-century Philippine fortress guarding the base of Monte Brasil."
+  },
+  {
+    "id": 10,
+    "name": "Sé Catedral de Angra do Heroísmo",
+    "category": [
+      "history",
+      "architecture",
+      "culture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6553,
+      "lng": -27.2206
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "The largest church in the Azores, featuring twin bell towers and gilded baroque woodwork."
+  },
+  {
+    "id": 11,
+    "name": "Museu de Angra do Heroísmo",
+    "category": [
+      "museum",
+      "history",
+      "culture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6581,
+      "lng": -27.2186
+    },
+    "estimated_duration_mins": 90,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 2,
+    "description": "Housed in a former 17th-century Franciscan convent, showcasing Azorean maritime, military, and cultural history."
+  },
+  {
+    "id": 12,
+    "name": "Palácio dos Capitães Generais",
+    "category": [
+      "museum",
+      "history",
+      "architecture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6569,
+      "lng": -27.2192
+    },
+    "estimated_duration_mins": 60,
+    "best_time_of_day": "morning",
+    "budget_tier": 2,
+    "description": "Historic Jesuit college turned royal palace with period rooms, azulejo tiles, and sacred art."
+  },
+  {
+    "id": 13,
+    "name": "Piscinas Naturais dos Biscoitos",
+    "category": [
+      "swimming",
+      "nature",
+      "relaxation"
+    ],
+    "area": "Biscoitos (North Coast)",
+    "coordinates": {
+      "lat": 38.8022,
+      "lng": -27.2589
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Natural black-lava rock swimming pools fed by Atlantic tides, framed by historic stone vineyard walls."
+  },
+  {
+    "id": 14,
+    "name": "Museu do Vinho dos Biscoitos",
+    "category": [
+      "museum",
+      "food_and_drink",
+      "culture"
+    ],
+    "area": "Biscoitos (North Coast)",
+    "coordinates": {
+      "lat": 38.7917,
+      "lng": -27.2581
+    },
+    "estimated_duration_mins": 60,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 2,
+    "description": "Small wine museum dedicated to Terceira's Verdelho wine tradition grown in volcanic stone curraletas."
+  },
+  {
+    "id": 15,
+    "name": "Miradouro do Facho",
+    "category": [
+      "viewpoint",
+      "photography"
+    ],
+    "area": "Praia da Vitória",
+    "coordinates": {
+      "lat": 38.7381,
+      "lng": -27.0608
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Hilltop monument overlooking the sandy beach, marina, and cityscape of Praia da Vitória."
+  },
+  {
+    "id": 16,
+    "name": "Praia Grande (Praia da Vitória)",
+    "category": [
+      "beach",
+      "swimming",
+      "relaxation"
+    ],
+    "area": "Praia da Vitória",
+    "coordinates": {
+      "lat": 38.7314,
+      "lng": -27.0603
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "The largest sandy beach on Terceira Island, located right along Praia da Vitória's promenade."
+  },
+  {
+    "id": 17,
+    "name": "Paul da Praia da Vitória",
+    "category": [
+      "nature",
+      "birdwatching",
+      "relaxation"
+    ],
+    "area": "Praia da Vitória",
+    "coordinates": {
+      "lat": 38.7347,
+      "lng": -27.0631
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Restored coastal wetland reserve in the middle of town, popular for birdwatching and flat boardwalk strolls."
+  },
+  {
+    "id": 18,
+    "name": "Piscinas Naturais de Porto Martins",
+    "category": [
+      "swimming",
+      "nature",
+      "relaxation"
+    ],
+    "area": "Porto Martins (East Coast)",
+    "coordinates": {
+      "lat": 38.6819,
+      "lng": -27.0581
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Calm volcanic coastal swimming pools with easy ladder access and sun decks."
+  },
+  {
+    "id": 19,
+    "name": "Miradouro de Santa Bárbara",
+    "category": [
+      "viewpoint",
+      "nature",
+      "photography"
+    ],
+    "area": "Serra de Santa Bárbara (West)",
+    "coordinates": {
+      "lat": 38.7303,
+      "lng": -27.3208
+    },
+    "estimated_duration_mins": 40,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "The highest point on Terceira (1,021m), offering panoramic views of the western coast and neighboring islands on clear days."
+  },
+  {
+    "id": 20,
+    "name": "Trilho Mistérios Negros (PRC01 TER)",
+    "category": [
+      "hiking",
+      "nature",
+      "adventure"
+    ],
+    "area": "Interior / Altares",
+    "coordinates": {
+      "lat": 38.7369,
+      "lng": -27.2747
+    },
+    "estimated_duration_mins": 150,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "5 km circular hike winding through volcanic lava domes, dense native juniper forest, and Lagoa do Negro."
+  },
+  {
+    "id": 21,
+    "name": "Trilho Rocha do Chambre (PRC06 TER)",
+    "category": [
+      "hiking",
+      "nature",
+      "adventure"
+    ],
+    "area": "Biscoitos / Interior",
+    "coordinates": {
+      "lat": 38.7586,
+      "lng": -27.2564
+    },
+    "estimated_duration_mins": 180,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "9 km trail ascending through cedar and heather forests to dramatic volcanic rock formations."
+  },
+  {
+    "id": 22,
+    "name": "Trilho Baías da Agualva (PR02 TER)",
+    "category": [
+      "hiking",
+      "nature",
+      "viewpoint"
+    ],
+    "area": "Agualva (North Coast)",
+    "coordinates": {
+      "lat": 38.7911,
+      "lng": -27.1856
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Scenic coastal trail along rugged northern basalt cliffs, natural coves, and seabird nesting habitats."
+  },
+  {
+    "id": 23,
+    "name": "Trilho Monte Brasil (PRC04 TER)",
+    "category": [
+      "hiking",
+      "nature",
+      "history"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6472,
+      "lng": -27.2261
+    },
+    "estimated_duration_mins": 150,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "7.5 km loop around the rim of Monte Brasil's volcanic crater with coastal batteries and forest trails."
+  },
+  {
+    "id": 24,
+    "name": "Miradouro da Ponta do Queimado",
+    "category": [
+      "viewpoint",
+      "nature",
+      "photography"
+    ],
+    "area": "Serreta (Far West)",
+    "coordinates": {
+      "lat": 38.7658,
+      "lng": -27.3753
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "evening",
+    "budget_tier": 1,
+    "description": "Westernmost cliffside viewpoint near the Serreta Lighthouse, ideal for watching sunsets over the Atlantic."
+  },
+  {
+    "id": 25,
+    "name": "Cascata das Frechas (Agualva)",
+    "category": [
+      "nature",
+      "relaxation",
+      "photography"
+    ],
+    "area": "Agualva (North Coast)",
+    "coordinates": {
+      "lat": 38.7731,
+      "lng": -27.1939
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Peaceful woodland waterfall and stone picnic park tucked into a green valley."
+  },
+  {
+    "id": 26,
+    "name": "Lagoa das Patas (Falca Recreational Forest)",
+    "category": [
+      "nature",
+      "relaxation",
+      "family"
+    ],
+    "area": "Doze Ribeiras / Interior",
+    "coordinates": {
+      "lat": 38.7192,
+      "lng": -27.2917
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Tranquil duck pond surrounded by cryptomeria trees, hydrangeas, and stone barbecue picnic tables."
+  },
+  {
+    "id": 27,
+    "name": "Miradouro do Raminho",
+    "category": [
+      "viewpoint",
+      "photography"
+    ],
+    "area": "Raminho (Northwest)",
+    "coordinates": {
+      "lat": 38.7864,
+      "lng": -27.3389
+    },
+    "estimated_duration_mins": 25,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Cliffside lookout overlooking terraced pastures and the islands of São Jorge and Graciosa on clear days."
+  },
+  {
+    "id": 28,
+    "name": "Zona Balnear do Negrito",
+    "category": [
+      "swimming",
+      "history",
+      "relaxation"
+    ],
+    "area": "São Mateus (South Coast)",
+    "coordinates": {
+      "lat": 38.6561,
+      "lng": -27.2836
+    },
+    "estimated_duration_mins": 90,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Coastal rocky swimming complex next to an old whale-watching station and 16th-century coastal fort."
+  },
+  {
+    "id": 29,
+    "name": "Porto de Pesca de São Mateus da Calheta",
+    "category": [
+      "food_and_drink",
+      "culture",
+      "local_life"
+    ],
+    "area": "São Mateus (South Coast)",
+    "coordinates": {
+      "lat": 38.6567,
+      "lng": -27.2722
+    },
+    "estimated_duration_mins": 90,
+    "best_time_of_day": "evening",
+    "budget_tier": 2,
+    "description": "Traditional fishing village famous for fresh grilled seafood restaurants right next to the harbor."
+  },
+  {
+    "id": 30,
+    "name": "Forte de São Sebastião (Castelinho)",
+    "category": [
+      "history",
+      "architecture",
+      "viewpoint"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6525,
+      "lng": -27.2133
+    },
+    "estimated_duration_mins": 40,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "16th-century seaside fortification guarding the eastern entrance to Angra Bay."
+  },
+  {
+    "id": 31,
+    "name": "Igreja da Misericórdia",
+    "category": [
+      "history",
+      "architecture",
+      "culture"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6539,
+      "lng": -27.2175
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Iconic blue-and-white baroque church sitting at the bottom of Rua Direita near Angra's marina."
+  },
+  {
+    "id": 32,
+    "name": "Miradouro da Cruz do Canário",
+    "category": [
+      "viewpoint",
+      "photography"
+    ],
+    "area": "Porto Judeu (Southeast Coast)",
+    "coordinates": {
+      "lat": 38.6475,
+      "lng": -27.1294
+    },
+    "estimated_duration_mins": 25,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Coastal viewpoint directly facing the Ilhéus das Cabras (Goat Islets) just offshore."
+  },
+  {
+    "id": 33,
+    "name": "Ilhéus das Cabras Boat Tour",
+    "category": [
+      "adventure",
+      "nature",
+      "wildlife"
+    ],
+    "area": "Angra do Heroísmo / Porto Judeu",
+    "coordinates": {
+      "lat": 38.6333,
+      "lng": -27.1489
+    },
+    "estimated_duration_mins": 120,
+    "best_time_of_day": "morning",
+    "budget_tier": 3,
+    "description": "Boat excursion around the twin volcanic islets off the south coast, great for seabirds and sea caves."
+  },
+  {
+    "id": 34,
+    "name": "Império do Espírito Santo de São Sebastião",
+    "category": [
+      "culture",
+      "architecture",
+      "history"
+    ],
+    "area": "Vila de São Sebastião (Southeast)",
+    "coordinates": {
+      "lat": 38.6669,
+      "lng": -27.0919
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "any",
+    "budget_tier": 1,
+    "description": "One of the oldest and most ornate colorful Holy Spirit chapels on Terceira, alongside a historic parish church."
+  },
+  {
+    "id": 35,
+    "name": "Miradouro da Serra do Morião (Nasce Água)",
+    "category": [
+      "viewpoint",
+      "nature"
+    ],
+    "area": "Angra do Heroísmo / Interior",
+    "coordinates": {
+      "lat": 38.6853,
+      "lng": -27.2131
+    },
+    "estimated_duration_mins": 30,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Overlooks the fertile valley above Angra do Heroísmo and Monte Brasil in the distance."
+  },
+  {
+    "id": 36,
+    "name": "Parque Urbano do Relvão",
+    "category": [
+      "relaxation",
+      "family",
+      "nature"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6514,
+      "lng": -27.2219
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Waterfront green park at the foot of Monte Brasil with walking paths, views of the bay, and outdoor space."
+  },
+  {
+    "id": 37,
+    "name": "Zona Balnear da Silveira",
+    "category": [
+      "swimming",
+      "relaxation"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6531,
+      "lng": -27.2325
+    },
+    "estimated_duration_mins": 90,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 1,
+    "description": "Popular rocky ocean swimming spot just west of Angra's center with clear water and Monte Brasil views."
+  },
+  {
+    "id": 38,
+    "name": "Queijaria Vaquinha (Cinco Ribeiras)",
+    "category": [
+      "food_and_drink",
+      "local_life",
+      "culture"
+    ],
+    "area": "Cinco Ribeiras (Southwest)",
+    "coordinates": {
+      "lat": 38.6811,
+      "lng": -27.3264
+    },
+    "estimated_duration_mins": 60,
+    "best_time_of_day": "afternoon",
+    "budget_tier": 2,
+    "description": "Artisanal family-run dairy farm where visitors can taste fresh Azorean cow's milk cheeses."
+  },
+  {
+    "id": 39,
+    "name": "Ponta das Contendas",
+    "category": [
+      "viewpoint",
+      "history",
+      "nature"
+    ],
+    "area": "São Sebastião (Southeast)",
+    "coordinates": {
+      "lat": 38.6442,
+      "lng": -27.0819
+    },
+    "estimated_duration_mins": 35,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Dramatic basalt coastline, historic lighthouse, and coastal fort ruins where the 1829 Battle of Praia took place."
+  },
+  {
+    "id": 40,
+    "name": "Mercado Duque de Bragança",
+    "category": [
+      "food_and_drink",
+      "local_life",
+      "shopping"
+    ],
+    "area": "Angra do Heroísmo",
+    "coordinates": {
+      "lat": 38.6561,
+      "lng": -27.2161
+    },
+    "estimated_duration_mins": 45,
+    "best_time_of_day": "morning",
+    "budget_tier": 1,
+    "description": "Local municipal market selling fresh Azorean produce, tropical fruits, local cheeses, and traditional pastries like Dona Amélia."
+  }
+]

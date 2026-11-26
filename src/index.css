@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-enter {
+  animation: panelEnter 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-panel-enter {
+    animation: none;
+  }
+}
+
+/* CARTO / Leaflet map container & popup integration */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}
+
+.terceira-carto-popup .leaflet-popup-content-wrapper {
+  border-radius: 0.875rem;
+  padding: 0;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 28px -6px rgb(15 23 42 / 0.18);
+  overflow: hidden;
+}
+
+.terceira-carto-popup .leaflet-popup-content {
+  margin: 0.625rem;
+  width: auto !important;
+}
+
+.terceira-carto-popup .leaflet-popup-close-button {
+  top: 6px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  z-index: 10;
+}
+
+.terceira-carto-popup .leaflet-popup-close-button:hover {
+  background: rgba(15, 23, 42, 0.92);
+  color: #ffffff;
+}
+
+.terceira-div-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Dark theme integration for Leaflet controls & React Portal popups */
+.dark .leaflet-container {
+  background: #0f172a;
+}
+
+.dark .terceira-carto-popup .leaflet-popup-content-wrapper {
+  background: #0f172a;
+  color: #f1f5f9;
+  border-color: #334155;
+  box-shadow: 0 14px 32px -6px rgb(2 6 23 / 0.65);
+}
+
+.dark .terceira-carto-popup .leaflet-popup-tip {
+  background: #0f172a;
+}
+
+.dark .terceira-carto-popup .leaflet-popup-close-button {
+  background: rgba(30, 41, 59, 0.9);
+  color: #f8fafc;
+}
+
+.dark .terceira-carto-popup .leaflet-popup-close-button:hover {
+  background: rgba(51, 65, 85, 1);
+}
+
+.dark .leaflet-control-zoom a {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+.dark .leaflet-control-zoom a:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(15, 23, 42, 0.85);
+  color: #94a3b8;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #93c5fd;
+}
+
+.terceira-carto-popup a.carto-popup-link-primary {
+  color: #1d4ed8;
+}
+
+.dark .terceira-carto-popup a.carto-popup-link-primary {
+  color: #93c5fd;
+}
+
+.terceira-carto-popup a.carto-popup-link-muted {
+  color: #475569;
+}
+
+.dark .terceira-carto-popup a.carto-popup-link-muted {
+  color: #cbd5e1;
+}

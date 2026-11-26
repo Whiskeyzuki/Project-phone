@@ -1,0 +1,6 @@
+{
+  "name": "Terceira Roteiros",
+  "description": "Criador de roteiros personalizados para explorar a Ilha Terceira nos Açores, com base no orçamento, interesses e duração da estadia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
