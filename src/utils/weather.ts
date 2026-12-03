@@ -48,7 +48,7 @@ export interface TerceiraWeatherPayload {
 }
 
 export const ANGRA_WEATHER_COORDS = { lat: 38.6558, lng: -27.2179 };
-export const SERRA_WEATHER_COORDS = { lat: 38.7303, lng: -27.3208 };
+export const SERRA_WEATHER_COORDS = { lat: 38.7297, lng: -27.3187 };
 
 export function buildOpenMeteoForecastUrl(
   lat: number,

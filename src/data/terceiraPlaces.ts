@@ -192,7 +192,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: '545 m de altitude',
-    coordinates: { lat: 38.7022, lng: -27.1066 },
+    coordinates: { lat: 38.7072, lng: -27.1103 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -285,7 +285,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: '90 m de profundidade',
-    coordinates: { lat: 38.7286, lng: -27.2147 },
+    coordinates: { lat: 38.7282, lng: -27.2165 },
     accessibility: {
       mobilityLevel: 'challenging',
       carAccessToView: false,
@@ -333,7 +333,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: '697 m de tubo de lava',
-    coordinates: { lat: 38.7372, lng: -27.2662 },
+    coordinates: { lat: 38.7374, lng: -27.2687 },
     accessibility: {
       mobilityLevel: 'challenging',
       carAccessToView: false,
@@ -381,7 +381,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0',
     },
     elevationOrFeature: 'Costa Norte basáltica',
-    coordinates: { lat: 38.8027, lng: -27.2584 },
+    coordinates: { lat: 38.8018, lng: -27.2575 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -567,7 +567,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Campo geotérmico ativo',
-    coordinates: { lat: 38.7288, lng: -27.2325 },
+    coordinates: { lat: 38.7289, lng: -27.231 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -661,7 +661,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Costa sueste basáltica',
-    coordinates: { lat: 38.6788, lng: -27.0581 },
+    coordinates: { lat: 38.6805, lng: -27.0552 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -707,7 +707,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Arribas do Noroeste',
-    coordinates: { lat: 38.7866, lng: -27.3452 },
+    coordinates: { lat: 38.7802, lng: -27.3572 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -751,7 +751,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Farol_da_serreta,_ilha_Terceira,_A%C3%A7ores_1.jpg',
     },
     elevationOrFeature: 'Extremo Oeste da ilha',
-    coordinates: { lat: 38.7654, lng: -27.3766 },
+    coordinates: { lat: 38.7658, lng: -27.3739 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -797,7 +797,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
     },
     elevationOrFeature: 'Reserva Florestal',
-    coordinates: { lat: 38.7161, lng: -27.2951 },
+    coordinates: { lat: 38.7177, lng: -27.2884 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -843,7 +843,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
     },
     elevationOrFeature: '5 km · Dificuldade média',
-    coordinates: { lat: 38.7318, lng: -27.2775 },
+    coordinates: { lat: 38.7379, lng: -27.268 },
     accessibility: {
       mobilityLevel: 'challenging',
       carAccessToView: false,
@@ -890,7 +890,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0',
     },
     elevationOrFeature: 'Farol & Costa Sudeste',
-    coordinates: { lat: 38.6442, lng: -27.0819 },
+    coordinates: { lat: 38.6436, lng: -27.0844 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -981,7 +981,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Museu & Paisagem Protegida',
-    coordinates: { lat: 38.7932, lng: -27.2564 },
+    coordinates: { lat: 38.7912, lng: -27.2601 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -1302,7 +1302,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: '1.021 m · Ponto mais alto',
-    coordinates: { lat: 38.7303, lng: -27.3208 },
+    coordinates: { lat: 38.7297, lng: -27.3187 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -1348,7 +1348,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0',
     },
     elevationOrFeature: 'Miradouro Costeiro',
-    coordinates: { lat: 38.6512, lng: -27.1526 },
+    coordinates: { lat: 38.6444, lng: -27.1318 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,
@@ -1438,7 +1438,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Reserva Marinha · Costa Sul',
-    coordinates: { lat: 38.638, lng: -27.1489 },
+    coordinates: { lat: 38.6303, lng: -27.1433 },
     accessibility: {
       mobilityLevel: 'challenging',
       carAccessToView: true,
@@ -1576,7 +1576,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'PR02 TER · Costa Norte',
-    coordinates: { lat: 38.7911, lng: -27.1856 },
+    coordinates: { lat: 38.7895, lng: -27.1952 },
     accessibility: {
       mobilityLevel: 'challenging',
       carAccessToView: true,
@@ -1622,7 +1622,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Piscina Oceânica · Angra',
-    coordinates: { lat: 38.6524, lng: -27.2292 },
+    coordinates: { lat: 38.6568, lng: -27.2358 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -1759,7 +1759,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0',
     },
     elevationOrFeature: 'Baía Histórica · 1581',
-    coordinates: { lat: 38.6476, lng: -27.0947 },
+    coordinates: { lat: 38.6483, lng: -27.0976 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -1804,7 +1804,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
         'https://commons.wikimedia.org/wiki/File:Costa_das_Quatro_Ribeiras,_Praia_da_Vit%C3%B3ria,_ilha_Terceira,_A%C3%A7ores.JPG',
     },
     elevationOrFeature: 'Costa Norte · Quatro Ribeiras',
-    coordinates: { lat: 38.7959, lng: -27.2202 },
+    coordinates: { lat: 38.7925, lng: -27.2247 },
     accessibility: {
       mobilityLevel: 'moderate',
       carAccessToView: true,
@@ -1988,7 +1988,7 @@ export const TERCEIRA_PLACES: TerceiraPlace[] = [
       licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
     },
     elevationOrFeature: 'Tradição Láctea · Cinco Ribeiras',
-    coordinates: { lat: 38.6811, lng: -27.3264 },
+    coordinates: { lat: 38.6808, lng: -27.3157 },
     accessibility: {
       mobilityLevel: 'accessible',
       carAccessToView: true,

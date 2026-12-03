@@ -108,16 +108,17 @@ const EXTRA_TERCEIRA_TOURIST_GEMS: CuratedNearbyGem[] = [
   {
     id: 'gem-gruta-agulhas',
     displayName: 'Gruta das Agulhas',
-    location: { lat: 38.6852, lng: -27.0545 },
-    zone: 'Praia da Vitória',
+    location: { lat: 38.6446, lng: -27.1051 },
+    zone: 'Angra do Heroísmo',
     categoryId: 'nature_parks',
     categoryLabel: 'Formação vulcânica',
-    description: 'Cavidade costeira esculpida pelo mar nas falésias de Porto Martins.',
+    description:
+      'Cavidade costeira esculpida pelo mar na Ponta dos Coelhos (Baía do Refugo, Porto Judeu).',
   },
   {
     id: 'gem-cisb',
     displayName: 'Centro de Interpretação da Serra de Santa Bárbara',
-    location: { lat: 38.7115, lng: -27.3082 },
+    location: { lat: 38.7126, lng: -27.3256 },
     zone: 'Interior & Serra',
     categoryId: 'museums_heritage',
     categoryLabel: 'Centro de interpretação',
@@ -126,7 +127,7 @@ const EXTRA_TERCEIRA_TOURIST_GEMS: CuratedNearbyGem[] = [
   {
     id: 'gem-mata-serreta',
     displayName: 'Reserva Florestal da Mata da Serreta',
-    location: { lat: 38.7582, lng: -27.3596 },
+    location: { lat: 38.7621, lng: -27.3476 },
     zone: 'Biscoitos & Norte',
     categoryId: 'nature_parks',
     categoryLabel: 'Reserva florestal',
@@ -135,7 +136,7 @@ const EXTRA_TERCEIRA_TOURIST_GEMS: CuratedNearbyGem[] = [
   {
     id: 'gem-cascata-frechas',
     displayName: 'Cascata das Frechas (Agualva)',
-    location: { lat: 38.7731, lng: -27.1939 },
+    location: { lat: 38.7723, lng: -27.1772 },
     zone: 'Biscoitos & Norte',
     categoryId: 'nature_parks',
     categoryLabel: 'Cascata e merendas',
@@ -144,7 +145,7 @@ const EXTRA_TERCEIRA_TOURIST_GEMS: CuratedNearbyGem[] = [
   {
     id: 'gem-serra-moriao',
     displayName: 'Miradouro da Serra do Morião (Nasce Água)',
-    location: { lat: 38.6853, lng: -27.2131 },
+    location: { lat: 38.6797, lng: -27.2128 },
     zone: 'Angra do Heroísmo',
     categoryId: 'tourist_attraction',
     categoryLabel: 'Miradouro interior',
@@ -153,7 +154,7 @@ const EXTRA_TERCEIRA_TOURIST_GEMS: CuratedNearbyGem[] = [
   {
     id: 'gem-pico-cruzinhas',
     displayName: 'Miradouro do Pico das Cruzinhas',
-    location: { lat: 38.6458, lng: -27.2244 },
+    location: { lat: 38.6473, lng: -27.2254 },
     zone: 'Angra do Heroísmo',
     categoryId: 'tourist_attraction',
     categoryLabel: 'Miradouro no Monte Brasil',
@@ -168,7 +169,8 @@ const EXTRA_GEM_EN: Record<
   'gem-gruta-agulhas': {
     displayName: 'Gruta das Agulhas Sea Cave',
     categoryLabel: 'Volcanic formation',
-    description: 'Coastal lava arch carved by Atlantic waves along the Porto Martins cliffs.',
+    description:
+      'Coastal lava arch carved by Atlantic waves at Ponta dos Coelhos (Baía do Refugo, Porto Judeu).',
   },
   'gem-cisb': {
     displayName: 'Serra de Santa Bárbara Interpretation Center',
@@ -233,12 +235,26 @@ export function formatDurationPt(millis: number, language: AppLanguage = 'pt'): 
   return mins === 0 ? `${hours} h` : `${hours} h ${mins} min`;
 }
 
-export function buildGoogleMapsPlaceSearchUrl(placeName: string): string {
+export function formatCoordinatesLabel(location: LatLngPoint): string {
+  return `${location.lat.toFixed(4)}°, ${location.lng.toFixed(4)}°`;
+}
+
+export function buildGoogleMapsPlaceSearchUrl(
+  placeName: string,
+  location?: LatLngPoint
+): string {
+  const query = location
+    ? `${location.lat.toFixed(6)},${location.lng.toFixed(6)}`
+    : `${placeName}, Ilha Terceira, Açores, Portugal`;
   const params = new URLSearchParams({
     api: '1',
-    query: `${placeName}, Ilha Terceira, Açores, Portugal`,
+    query,
   });
   return `https://www.google.com/maps/search/?${params.toString()}`;
+}
+
+export function buildGoogleEarthUrl(location: LatLngPoint, distanceMeters = 900): string {
+  return `https://earth.google.com/web/@${location.lat.toFixed(6)},${location.lng.toFixed(6)},120a,${distanceMeters}d,35y,0h,0t,0r`;
 }
 
 export function buildGoogleMapsDirectionsToPlaceUrl(
@@ -247,7 +263,7 @@ export function buildGoogleMapsDirectionsToPlaceUrl(
   travelMode: RouteTravelMode = 'driving'
 ): string {
   const destination = location
-    ? `${location.lat},${location.lng}`
+    ? `${location.lat.toFixed(6)},${location.lng.toFixed(6)}`
     : `${placeName}, Ilha Terceira, Açores, Portugal`;
   const params = new URLSearchParams({
     api: '1',
@@ -265,7 +281,9 @@ export function buildGoogleMapsDirectionsUrl(
     return 'https://www.google.com/maps/search/?api=1&query=Ilha+Terceira,+A%C3%A7ores';
   }
   const formatStop = (s: { name: string; location?: LatLngPoint }) =>
-    s.location ? `${s.location.lat},${s.location.lng}` : `${s.name}, Ilha Terceira, Açores`;
+    s.location
+      ? `${s.location.lat.toFixed(6)},${s.location.lng.toFixed(6)}`
+      : `${s.name}, Ilha Terceira, Açores`;
 
   if (stops.length === 1) {
     return buildGoogleMapsDirectionsToPlaceUrl(
